@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "spatialanchor:block/prayer_anchor" }
+  }
+}

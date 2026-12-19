@@ -12,6 +12,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import com.waco.spatialanchor.SpatialAnchorMod;
 import com.waco.spatialanchor.item.ModItems;
 import com.waco.spatialanchor.item.SpatialAnchorItem;
+import com.waco.spatialanchor.item.PrayerAnchorItem;
 
 public class ModBlocks {
 
@@ -38,6 +39,24 @@ public class ModBlocks {
             ModItems.ITEMS.register(
                     "spatial_anchor",
                     () -> new SpatialAnchorItem(SPATIAL_ANCHOR.get(), new Item.Properties())
+            );
+
+    // ─────────────────────────────────────────────────────────────────────
+    // Prayer Anchor（Sable のディメンション再接続バグ対策）
+    // ─────────────────────────────────────────────────────────────────────
+    public static final DeferredBlock<PrayerAnchorBlock> PRAYER_ANCHOR =
+            BLOCKS.registerBlock(
+                    "prayer_anchor",
+                    PrayerAnchorBlock::new,
+                    BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.METAL)
+                            .strength(3.5f, 1200f)
+            );
+
+    public static final DeferredHolder<Item, BlockItem> PRAYER_ANCHOR_ITEM =
+            ModItems.ITEMS.register(
+                    "prayer_anchor",
+                    () -> new PrayerAnchorItem(PRAYER_ANCHOR.get(), new Item.Properties())
             );
 
     public static void register(IEventBus modEventBus) {

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": { "item": "minecraft:crying_obsidian" },
+    "G": { "item": "minecraft:glowstone_dust" },
+    "A": { "item": "create:andesite_alloy" },
+    "E": { "item": "minecraft:ender_eye" }
+  },
+  "pattern": [
+    "CGC",
+    "AEA",
+    "CGC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "spatialanchor:prayer_anchor"
+  }
+}

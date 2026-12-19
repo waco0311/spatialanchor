@@ -20,5 +20,13 @@
   "goggles.spatialanchor.required_stress": "必要応力: %s su",
   "spatialanchor.display_source.spatial_anchor_status": "アンカー稼働状態",
   "spatialanchor.display_source.spatial_anchor_position": "アンカー座標",
-  "spatialanchor.display_source.spatial_anchor_weight": "船重量"
+  "spatialanchor.display_source.spatial_anchor_weight": "船重量",
+  "block.spatialanchor.prayer_anchor": "祈りのアンカー",
+  "message.spatialanchor.prayer_anchor.returned": "[祈りのアンカー] 機体へ帰還しました",
+  "message.spatialanchor.prayer_anchor.lost": "[祈りのアンカー] 機体が見つからないため、最後の座標に留まりました",
+  "item.spatialanchor.prayer_anchor.tooltip.hold": "[Shift] で詳細",
+  "item.spatialanchor.prayer_anchor.tooltip.line1": "オーバーワールド以外で機体に乗ったまま切断すると、",
+  "item.spatialanchor.prayer_anchor.tooltip.line2": "再接続時に機体へ帰還させる。",
+  "item.spatialanchor.prayer_anchor.tooltip.line3": "動力不要。機体に設置するだけで機能する。",
+  "item.spatialanchor.prayer_anchor.tooltip.line4": "機体が見つからない場合は最後の座標に留まる。"
 }

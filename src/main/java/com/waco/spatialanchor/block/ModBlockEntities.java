@@ -20,6 +20,14 @@ public class ModBlockEntities {
                             .build(null)
             );
 
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PrayerAnchorBlockEntity>> PRAYER_ANCHOR =
+            BLOCK_ENTITIES.register(
+                    "prayer_anchor",
+                    () -> BlockEntityType.Builder
+                            .of(PrayerAnchorBlockEntity::new, ModBlocks.PRAYER_ANCHOR.get())
+                            .build(null)
+            );
+
     public static void register(IEventBus modEventBus) {
         BLOCK_ENTITIES.register(modEventBus);
     }

@@ -20,5 +20,13 @@
   "goggles.spatialanchor.required_stress": "Required stress: %s su",
   "spatialanchor.display_source.spatial_anchor_status": "Anchor Status",
   "spatialanchor.display_source.spatial_anchor_position": "Anchor Position",
-  "spatialanchor.display_source.spatial_anchor_weight": "Ship Weight"
+  "spatialanchor.display_source.spatial_anchor_weight": "Ship Weight",
+  "block.spatialanchor.prayer_anchor": "Prayer Anchor",
+  "message.spatialanchor.prayer_anchor.returned": "[Prayer Anchor] Returned to your ship",
+  "message.spatialanchor.prayer_anchor.lost": "[Prayer Anchor] Ship not found; staying at your last position",
+  "item.spatialanchor.prayer_anchor.tooltip.hold": "[Shift] for details",
+  "item.spatialanchor.prayer_anchor.tooltip.line1": "If you disconnect while aboard a ship outside the Overworld,",
+  "item.spatialanchor.prayer_anchor.tooltip.line2": "returns you to the ship when you reconnect.",
+  "item.spatialanchor.prayer_anchor.tooltip.line3": "No power needed. Just place it on the ship.",
+  "item.spatialanchor.prayer_anchor.tooltip.line4": "If the ship can't be found, you stay at your last position."
 }

@@ -60,6 +60,7 @@ public class SpatialAnchorMod {
     private void addCreativeTab(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
             event.accept(ModBlocks.SPATIAL_ANCHOR_ITEM.get());
+            event.accept(ModBlocks.PRAYER_ANCHOR_ITEM.get());
         }
     }
 

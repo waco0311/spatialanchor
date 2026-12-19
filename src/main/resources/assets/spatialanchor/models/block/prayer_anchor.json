@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "spatialanchor:block/prayer_anchor_side",
+    "top":    "spatialanchor:block/prayer_anchor_top",
+    "bottom": "spatialanchor:block/prayer_anchor_bottom",
+    "side":   "spatialanchor:block/prayer_anchor_side"
+  }
+}
